@@ -1,0 +1,27 @@
+
+======================================================================
+STEP 6b: EVALUARE LA NIVEL DE PACIENT (max prob ochi stg + dr)
+======================================================================
+  Pacienți evaluați: 672
+  (comparativ cu 2540 imagini individuale în STEP 6)
+
+CLASSIFICATION REPORT – Nivel Pacient (praguri per-clasă):
+              precision    recall  f1-score   support
+
+      Normal       0.36      1.00      0.53       212
+    Diabetes       0.38      0.95      0.54       216
+    Glaucoma       0.34      0.86      0.49        49
+    Cataract       0.29      0.95      0.45        41
+         AMD       0.31      0.78      0.44        36
+Hypertension       0.33      0.17      0.22        24
+      Myopia       0.29      1.00      0.45        25
+       Other       0.43      0.67      0.53       201
+
+   micro avg       0.37      0.86      0.51       804
+   macro avg       0.34      0.80      0.46       804
+weighted avg       0.37      0.86      0.51       804
+ samples avg       0.40      0.87      0.53       804
+
+  Macro F1 per-imagine : 0.4764
+  Macro F1 per-pacient : 0.4567
+  Delta (patient - img): -0.0198

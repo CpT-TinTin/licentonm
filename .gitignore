@@ -1,0 +1,19 @@
+# Mac OS
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Kaggle credentials
+kaggle.json
+
+# Model files
+*.h5
+*.keras
+*.pt
+*.pth
+
+# Virtual environments
+venv/
+env/
+.env
