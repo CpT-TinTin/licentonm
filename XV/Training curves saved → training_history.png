@@ -1,0 +1,42 @@
+Training curves saved → training_history.png
+
+⏳ Generating predictions on validation set…
+
+Per-class optimal thresholds (maximise F2-score):
+  N: threshold=0.35  F2=0.7470
+  D: threshold=0.40  F2=0.7190
+  G: threshold=0.65  F2=0.5661
+  C: threshold=0.75  F2=0.7644
+  A: threshold=0.60  F2=0.4423
+  H: threshold=0.70  F2=0.2650
+  M: threshold=0.65  F2=0.7856
+  O: threshold=0.40  F2=0.6559
+
+CLASSIFICATION REPORT (per-class optimal thresholds):
+              precision    recall  f1-score   support
+
+      Normal     0.3870    0.9732    0.5538       822
+    Diabetes     0.3536    0.9694    0.5182       816
+    Glaucoma     0.3112    0.7120    0.4331       184
+    Cataract     0.7011    0.7821    0.7394       156
+         AMD     0.2431    0.5563    0.3383       142
+Hypertension     0.1064    0.4222    0.1700        90
+      Myopia     0.7184    0.8043    0.7590        92
+       Other     0.2760    1.0000    0.4326       700
+
+   micro avg     0.3327    0.9111    0.4874      3002
+   macro avg     0.3871    0.7774    0.4931      3002
+weighted avg     0.3587    0.9111    0.5027      3002
+ samples avg     0.3408    0.9213    0.4856      3002
+
+Per-class ROC-AUC:
+  Normal         : 0.7290
+  Diabetes       : 0.7077
+  Glaucoma       : 0.8575
+  Cataract       : 0.9423
+  AMD            : 0.8511
+  Hypertension   : 0.7340
+  Myopia         : 0.9345
+  Other          : 0.6473
+
+  Mean ROC-AUC: 0.8004
